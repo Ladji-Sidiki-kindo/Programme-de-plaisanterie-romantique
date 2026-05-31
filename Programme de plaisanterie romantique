@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saint Valentin</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffe6e6;
+            text-align: center;
+            padding: 50px;
+            color: #d63031;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            display: inline-block;
+            max-width: 90%;
+        }
+        h1 { font-size: 2.5em; margin-bottom: 10px; }
+        p { font-size: 1.3em; color: #4e4e4e; }
+        .btn {
+            background-color: #ff7675;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            cursor: pointer;
+            border-radius: 25px;
+            margin: 10px;
+            transition: 0.2s;
+        }
+        .btn:hover { background-color: #d63031; }
+        .btn-no { background-color: #b2bec3; }
+        .btn-no:hover { background-color: #636e72; }
+        .result { font-size: 1.5em; margin-top: 20px; font-weight: bold; }
+        .flowers { font-size: 4em; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="container" id="box">
+    <h1>💖 Saint Valentin 💖</h1>
+    <p>Voulez-vous être ma valentine ?</p>
+    <button class="btn" onclick="reponseOui()">Oui ! 😍</button>
+    <button class="btn btn-no" onclick="reponseNon()">Non 😢</button>
+    <div id="affichage" class="result"></div>
+</div>
+
+<script>
+    function reponseOui() {
+        document.getElementById("box").innerHTML = `
+            <h1>Merveilleux ! 🎉</h1>
+            <div class="flowers">💐🌹🌸🌺🌷</div>
+            <p>Merci pour votre réponse !</p>
+        `;
+    }
+
+    function reponseNon() {
+        document.getElementById("affichage").innerHTML = "Erreur système : Choix inattendu ! 😉 Préparez-vous à recommencer !";
+    }
+</script>
+
+</body>
+</html>
